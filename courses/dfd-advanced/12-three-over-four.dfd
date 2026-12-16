@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 12: Polyrhythm 3 over 4
+# Objective: Three equally spaced ride notes against four bass drum beats.
+# Practice: Ride onsets at 0, 4/3 and 8/3 beats. Bars 1-2 write them on a triplet grid, bars 3-4 as one group spanning four beats in a separate voice; both forms give the same onsets.
 BPM80
 BAR4/4
-RD+BD:ER:ER|BD:RD:ER|BD:ER:RD|BD
-RD+BD:ER:ER|BD:RD:ER|BD:ER:RD|BD
-RD+BD:ER:ER|BD:RD:ER|BD:ER:RD|BD
-RD+BD:ER:ER|BD:RD:ER|BD:ER:RD|BD
+RD+BD:ER:ER|BD:RD:ER|BD:ER:RD|BD x2
+(RD:RD:RD)*4 ; BD|BD|BD|BD x2

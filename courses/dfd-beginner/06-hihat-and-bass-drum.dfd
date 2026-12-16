@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 06: Hi-hat with bass drum
+# Objective: Coordinate the right foot with the hi-hat on beats 1 and 3.
+# Practice: Both sounds must start at exactly the same moment (no flam between hand and foot).
 BPM70
 BAR4/4
-HH+BD:HH|HH:HH|HH+BD:HH|HH:HH
-HH+BD:HH|HH:HH|HH+BD:HH|HH:HH
-HH+BD:HH|HH:HH|HH+BD:HH|HH:HH
-HH+BD:HH|HH:HH|HH+BD:HH|HH:HH
+HH+BD:HH|HH:HH|HH+BD:HH|HH:HH x4

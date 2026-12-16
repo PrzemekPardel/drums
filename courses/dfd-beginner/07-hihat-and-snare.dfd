@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 07: Hi-hat with snare backbeat
+# Objective: Place the backbeat on beats 2 and 4.
+# Practice: Left hand on the snare, right hand stays on the hi-hat.
 BPM70
 BAR4/4
-HH:HH|HH+SD:HH|HH:HH|HH+SD:HH
-HH:HH|HH+SD:HH|HH:HH|HH+SD:HH
-HH:HH|HH+SD:HH|HH:HH|HH+SD:HH
-HH:HH|HH+SD:HH|HH:HH|HH+SD:HH
+HH:HH|HH+SD:HH|HH:HH|HH+SD:HH x4

@@ -1,6 +1,7 @@
+# Drums for Developers - Intermediate, lesson 16: Paradiddle between hi-hat and snare
+# Objective: The paradiddle (R L R R L R L L) with the right hand on the hi-hat and the left on the snare.
+# Practice: Say the sticking aloud. The pattern repeats every two beats.
 BPM70
 BAR4/4
-HH:SD:HH:HH|SD:HH:SD:SD|HH:SD:HH:HH|SD:HH:SD:SD
-HH:SD:HH:HH|SD:HH:SD:SD|HH:SD:HH:HH|SD:HH:SD:SD
-HH+BD:SD:HH:HH|SD:HH:SD:SD|HH+BD:SD:HH:HH|SD:HH:SD:SD
-HH+BD:SD:HH:HH|SD:HH:SD:SD|HH+BD:SD:HH:HH|SD:HH:SD:SD
+HH.R>:SD.L:HH.R:HH.R|SD.L>:HH.R:SD.L:SD.L|HH.R>:SD.L:HH.R:HH.R|SD.L>:HH.R:SD.L:SD.L x2
+HH.R>+BD:SD.L:HH.R:HH.R|SD.L>:HH.R:SD.L:SD.L|HH.R>+BD:SD.L:HH.R:HH.R|SD.L>:HH.R:SD.L:SD.L x2

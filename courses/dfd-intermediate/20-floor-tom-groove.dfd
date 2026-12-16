@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 20: Floor-tom groove
+# Objective: A tribal pattern on the floor tom: an eighth note followed by two sixteenths on every beat.
+# Practice: Same rhythm as the gallop; here played by the right hand with the backbeat on 2 and 4.
 BPM110
 BAR4/4
-FT+BD:SR:FT:FT|FT+SD:SR:FT:FT|FT+BD:SR:FT:FT|FT+SD:SR:FT:FT
-FT+BD:SR:FT:FT|FT+SD:SR:FT:FT|FT+BD:SR:FT:FT|FT+SD:SR:FT:FT
-FT+BD:SR:FT:FT|FT+SD:SR:FT:FT|FT+BD:SR:FT:FT|FT+SD:SR:FT:FT
-FT+BD:SR:FT:FT|FT+SD:SR:FT:FT|FT+BD:SR:FT:FT|FT+SD:SR:FT:FT
+FT+BD:SR:FT:FT|FT+SD:SR:FT:FT|FT+BD:SR:FT:FT|FT+SD:SR:FT:FT x4

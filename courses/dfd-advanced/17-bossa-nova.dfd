@@ -1,3 +1,6 @@
+# Drums for Developers - Advanced, lesson 17: Bossa nova
+# Objective: Two-bar bossa nova with the clave on the side stick.
+# Practice: Side-stick onsets on eighth positions 0, 3, 6, 10 and 13 of the two-bar cycle.
 BPM140
 BAR4/4
 HH+BD+SS:HH|HH:HH+BD+SS|HH+BD:HH|HH+SS:HH+BD

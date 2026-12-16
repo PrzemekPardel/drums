@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 08: Groove in 7/8
+# Objective: Seven eighth-note beats grouped 2 + 2 + 3.
+# Practice: The tempo counts eighth notes. Count 1 2 1 2 1 2 3.
 BPM220
 BAR7/8
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD
+HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD x3
 HH+BD|HH|SD|SD|T1|T2|FT

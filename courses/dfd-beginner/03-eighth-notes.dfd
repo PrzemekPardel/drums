@@ -1,6 +1,8 @@
+# Drums for Developers - Beginner, lesson 03: Eighth notes
+# Objective: Two equal strokes per beat (1 and 2 and ...).
+# Practice: Alternate hands. The second stroke of each pair falls exactly halfway between beats.
 BPM60
 BAR4/4
-SD:SD|SD:SD|SD:SD|SD:SD
-SD:SD|SD:SD|SD:SD|SD:SD
+SD:SD|SD:SD|SD:SD|SD:SD x2
 SD:SD|SD:SD|SD:SD|SD
 SD:SD|SD|SD:SD|SD

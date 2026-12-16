@@ -1,7 +1,8 @@
+# Drums for Developers - Beginner, lesson 17: One-bar fill
+# Objective: Play a full bar of eighth notes around the kit.
+# Practice: Lead with the right hand on every downbeat (R L R L ...).
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x3
 SD:SD|T1:T1|T2:T2|FT:FT
 CC+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH

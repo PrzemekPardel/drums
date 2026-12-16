@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 14: Polyrhythm 4 over 3
+# Objective: Four equally spaced ride notes against three bass drum beats.
+# Practice: Ride onsets at 0, 3/4, 6/4 and 9/4 beats: first on a sixteenth-note grid, then as (RD:RD:RD:RD)*3 against the bass drum voice.
 BPM70
 BAR3/4
-RD+BD:SR:SR:RD|BD:SR:RD:SR|BD:RD:SR:SR
-RD+BD:SR:SR:RD|BD:SR:RD:SR|BD:RD:SR:SR
-RD+BD:SR:SR:RD|BD:SR:RD:SR|BD:RD:SR:SR
-RD+BD:SR:SR:RD|BD:SR:RD:SR|BD:RD:SR:SR
+RD+BD:SR:SR:RD|BD:SR:RD:SR|BD:RD:SR:SR x2
+(RD:RD:RD:RD)*3 ; BD|BD|BD x2

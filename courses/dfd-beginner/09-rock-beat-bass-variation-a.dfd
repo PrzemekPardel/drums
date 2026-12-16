@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 09: Rock beat, bass drum on 3-and
+# Objective: Add a bass drum note on an offbeat.
+# Practice: The extra note sits with the hi-hat on the 'and' of 3.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH x4

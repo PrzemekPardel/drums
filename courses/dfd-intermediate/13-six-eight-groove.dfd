@@ -1,6 +1,8 @@
+# Drums for Developers - Intermediate, lesson 13: Groove in 6/8
+# Objective: Six eighth-note beats grouped 3 + 3.
+# Practice: The tempo counts eighth notes; the felt pulse is the dotted quarter (75 per minute).
 BPM150
 BAR6/8
-HH+BD|HH|HH|HH+SD|HH|HH
-HH+BD|HH|HH|HH+SD|HH|HH
+HH+BD|HH|HH|HH+SD|HH|HH x2
 HH+BD|HH|HH+BD|HH+SD|HH|HH+BD
 SD|SD|SD|T1|T2|FT

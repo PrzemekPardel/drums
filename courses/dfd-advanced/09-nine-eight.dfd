@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 09: Groove in 9/8
+# Objective: Nine eighth-note beats grouped 2 + 2 + 2 + 3.
+# Practice: Unlike 9/8 in compound meter (3 + 3 + 3), this grouping is irregular.
 BPM220
 BAR9/8
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD|HH|HH
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD|HH|HH
-HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD|HH|HH
+HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD|HH|HH x3
 HH+BD|HH|HH+SD|HH|SD|SD|T1|T2|FT

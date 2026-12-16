@@ -93,7 +93,7 @@ HH+BD:HH|HH+SD|HH+BD:HH|HH+BD
 ```
 
 ## Notation rules
-1. Line 1 is the tempo (`BPM<number>`), line 2 is the time signature (`BAR<beats>/<unit>`), every following line is exactly one bar. Empty lines and comments are not allowed.
+1. The first line is the tempo (`BPM<number>`), the second line is the time signature (`BAR<beats>/<unit>`), every following line is one bar. Empty lines and comments (section *Notation version 2*) are ignored when counting lines.
 2. The tempo refers to the beat unit of the time signature. In `BAR4/4` it counts quarter notes, in `BAR6/8` it counts eighth notes (e.g. 46 dotted quarters per minute is written `BPM138` in `BAR6/8`).
 3. The symbol `|` separates beats. A bar must contain exactly as many beats as the upper number of the time signature (4 in `BAR4/4`, 6 in `BAR6/8`).
 4. The symbol `:` divides one beat into equal parts. The number of parts defines the note value:
@@ -115,7 +115,7 @@ HH+BD:HH|HH+SD|HH+BD:HH|HH+BD
 | `BAR x/4` | `QR` | `ER` | `SR` | `TSR` | `SFR` |
 | `BAR x/8` | `ER` | `SR` | `TSR` | `SFR` | - |
 
-7. `GN` is a ghost note played on the snare drum.
+7. `GN` is a ghost note played on the snare drum (an alias of `SD@pp`, see below).
 
 ## Example 2 - subdivisions and rests
 > Gallop: eighth note followed by two sixteenth notes on the bass drum (positions 1, 3 and 4 of a sixteenth-note beat)
@@ -134,11 +134,56 @@ HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD
 CC+BD|QR|QR|QR
 ```
 
+# Notation version 2
+Version 2 extends the notation without changing the meaning of any version 1 file. All constructs are defined by the onsets and durations they produce: an item that occupies the time interval [t, t + d) divided into n equal parts gives parts [t + k·d/n, t + (k+1)·d/n), k = 0 … n−1. The formal grammar and semantics are in [docs/notation-spec.md](docs/notation-spec.md).
+
+| Construct | Syntax | Example | Meaning |
+|---|---|---|---|
+| Universal rest | `R` | `BD:R:BD:BD` | rest whose length is given by its position (the symbols `QR`, `ER`, ... remain valid) |
+| Nested group | `( … )` | `BD:(SD:SD)` | onsets 0, 1/2, 3/4 of the beat |
+| Group over m beats | `( … )*m` | `(SD:SD:SD)*2` | quarter-note triplet: 3 notes in 2 beats, onsets 0, 2/3, 4/3 |
+| Dynamics | `@pp` `@p` `@mp` `@mf` `@f` `@ff` `@1-127` | `SD@pp` | velocity 33, 49, 64, 80, 96, 112 or the given value; default `mf` |
+| Accent | `>` | `SD>` | same as `@f` |
+| Flam, drag | `~`, `~~` | `~SD` | grace notes (pp) 1/32 beat and 2/32 beat before the note |
+| Buzz roll | `*` | `SD*` | strokes every 1/32 whole note across the item |
+| Choke | `!` | `CC!` | the sound stops at the end of the item; otherwise it rings until the next stroke on the same instrument |
+| Rim shot | `^` | `SD^` | rim shot (velocity 127 unless a level is given) |
+| Sticking | `.R` `.L` `.RF` `.LF` | `SD.R:SD.L` | right/left hand, right/left foot; no effect on sound |
+| Voices | `;` | `RD:RD\|RD:RD\|RD:RD\|RD:RD ; BD\|SD\|BD\|SD` | simultaneous layers; each voice must fill the bar |
+| Comment | `#` | `# verse groove` | ignored to the end of the line |
+| Section | `[Name]` | `[Chorus]` | names the following bars |
+| Repeat | `xK` | `HH:HH\|HH:HH\|HH:HH\|HH:HH x4` | the bar is played K times |
+| Bar repeat | `%` | `% x3` | the previous bar again (K times) |
+| Tempo change | `BPMn` | `BPM140` | from the next bar |
+| Tempo ramp | `BPMa>b` | `BPM100>140` | linear change per beat, first beat a, last beat before the next `BPM` line b |
+| Meter change, grouping | `BARn/u`, `BARn/u=g1+g2+…` | `BAR7/8=2+2+3` | from the next bar; the groups must sum to n |
+| Swing | `SWINGs` (50-99) | `SWING67` | each beat is mapped [0, 1/2] → [0, s], [1/2, 1] → [s, 1]; `SWING50` is straight |
+
+Order of modifiers on one element: `~`/`~~`, symbol, `^`, `.R`/`.L`/`.RF`/`.LF`, `@level` or `>`, `!` or `*`, for example `~SD^.L@ff`. Swing applies to every onset of the beat, tuplets included; write `SWING50` before a passage that must stay even.
+
+## Example 3 - version 2
+```
+# Polyrhythm and swing study
+BPM120
+BAR4/4
+[Swing]
+SWING67
+RD:RD|RD:RD|RD:RD|RD:RD ; BD@pp|BD@pp+PHH|BD@pp|BD@pp+PHH x3
+RD:RD|RD:RD|~SD.L|SD.R> ; BD@pp|BD@pp+PHH|QR|QR
+[Three over four]
+SWING50
+(RD:RD:RD)*4 ; BD|SD|BD|SD x2
+%
+[Ending]
+BPM120>90
+SD.R:SD.L:SD.R:SD.L|SD*|SD*|CC!+BD
+```
+
 # Files
 - Notation files use the extension `.dfd` (plain UTF-8 text).
 - [songs/](songs/README.md) - example grooves of popular rock, pop-rock, pop and metal songs
-- [courses/](courses/README.md) - courses and lessons for drummers (beginner, intermediate and advanced, 22 lessons each)
-- [docs/notation-rfc.md](docs/notation-rfc.md) - formal grammar, timing semantics and proposed extensions of the notation
+- [courses/](courses/README.md) - courses and lessons for drummers (beginner 22, intermediate 23 and advanced 24 lessons)
+- [docs/notation-spec.md](docs/notation-spec.md) - formal grammar and timing semantics of the notation
 - [tools/](tools/README.md) - validator, grid view and MIDI export (`python tools/dfd.py --help`)
 - [CONTRIBUTING.md](CONTRIBUTING.md) - how to add songs, lessons and notation changes
 

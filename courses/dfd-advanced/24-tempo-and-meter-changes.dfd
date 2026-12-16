@@ -1,0 +1,20 @@
+# Drums for Developers - Advanced, lesson 24: Tempo ramp and meter changes
+# Objective: Linear accelerando from 100 to 140 BPM over four bars, then 7/8 with two different groupings, 5/8 and a return to 4/4.
+# Practice: At BPM280 the eighth note of 7/8 lasts as long as the eighth note of 4/4 at BPM140, so the pulse of the subdivision stays constant.
+BPM100
+BAR4/4
+[Accelerando]
+BPM100>140
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x3
+HH+BD:HH|HH+SD:HH|HH+BD:HH|SD:SD:SD:SD
+[Odd meters]
+BPM280
+BAR7/8=2+2+3
+HH+BD|HH|HH+SD|HH|HH+BD|HH|HH+SD
+BAR7/8=3+2+2
+HH+BD|HH|HH|HH+SD|HH|HH+BD|HH+SD
+BAR5/8=3+2
+HH+BD|HH|HH|HH+SD|HH
+BAR4/4
+BPM140
+CC+BD|QR|QR|QR

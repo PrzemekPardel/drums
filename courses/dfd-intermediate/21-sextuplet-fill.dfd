@@ -1,7 +1,9 @@
+# Drums for Developers - Intermediate, lesson 21: Sixteenth-note sextuplet fill
+# Objective: Six equal notes per beat, first with hands only, then with the bass drum on every third note.
+# Practice: Six parts are two triplets per beat: count 1-la-li-and-la-li.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x2
 SD:SD:SD:SD:SD:SD|T1:T1:T1:T1:T1:T1|T2:T2:T2:T2:T2:T2|FT:FT:FT:FT:FT:FT
 SD:SD:BD:SD:SD:BD|T1:T1:BD:T1:T1:BD|T2:T2:BD:T2:T2:BD|FT:FT:BD:FT:FT:BD
 CC+BD|QR|QR|QR

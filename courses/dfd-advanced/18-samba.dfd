@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 18: Samba
+# Objective: Samba bass drum (1, a, 2, a ...) with a side-stick pattern.
+# Practice: The bass drum imitates the surdo; keep the sixteenths on the hi-hat light.
 BPM100
 BAR4/4
-HH+BD:HH:HH:HH+BD|HH+BD+SS:HH:HH:HH+BD|HH+BD:HH:HH+SS:HH+BD|HH+BD:HH+SS:HH:HH+BD
-HH+BD:HH:HH:HH+BD|HH+BD+SS:HH:HH:HH+BD|HH+BD:HH:HH+SS:HH+BD|HH+BD:HH+SS:HH:HH+BD
-HH+BD:HH:HH:HH+BD|HH+BD+SS:HH:HH:HH+BD|HH+BD:HH:HH+SS:HH+BD|HH+BD:HH+SS:HH:HH+BD
-HH+BD:HH:HH:HH+BD|HH+BD+SS:HH:HH:HH+BD|HH+BD:HH:HH+SS:HH+BD|HH+BD:HH+SS:HH:HH+BD
+HH+BD:HH:HH:HH+BD|HH+BD+SS:HH:HH:HH+BD|HH+BD:HH:HH+SS:HH+BD|HH+BD:HH+SS:HH:HH+BD x4

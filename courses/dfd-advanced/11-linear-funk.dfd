@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 11: Linear funk
+# Objective: A linear sixteenth-note pattern with ghost notes and an open hi-hat.
+# Practice: Exactly one sound per sixteenth except beat 1, where the hi-hat and bass drum coincide.
 BPM90
 BAR4/4
-HH+BD:GN:HH:BD|SD:GN:HH:BD|HH:BD:GN:HH|SD:GN:OHH:BD
-HH+BD:GN:HH:BD|SD:GN:HH:BD|HH:BD:GN:HH|SD:GN:OHH:BD
-HH+BD:GN:HH:BD|SD:GN:HH:BD|HH:BD:GN:HH|SD:GN:OHH:BD
-HH+BD:GN:HH:BD|SD:GN:HH:BD|HH:BD:GN:HH|SD:GN:OHH:BD
+HH+BD:GN:HH:BD|SD:GN:HH:BD|HH:BD:GN:HH|SD:GN:OHH:BD x4

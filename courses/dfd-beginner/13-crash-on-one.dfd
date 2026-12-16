@@ -1,3 +1,6 @@
+# Drums for Developers - Beginner, lesson 13: Crash on beat 1
+# Objective: Mark the start of a phrase with a crash together with the bass drum.
+# Practice: Return to the hi-hat immediately on the 'and' of 1.
 BPM80
 BAR4/4
 CC+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH

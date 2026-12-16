@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 10: Half-time shuffle with ghost notes
+# Objective: Ghost notes on the middle triplet with the backbeat on beat 3.
+# Practice: Right hand on the first and third triplet, left hand on the middle one and on the backbeat.
 BPM172
 BAR4/4
-HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD
-HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD
-HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD
+HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD x3
 HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|SD:SD:SD

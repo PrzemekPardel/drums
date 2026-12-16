@@ -1,0 +1,10 @@
+# Drums for Developers - Advanced, lesson 23: Flams, drags and buzz rolls
+# Objective: Flam (~), flam accent, drag (~~), buzz roll (*) and a choked crash (!).
+# Practice: The grace note of a flam or drag is played pp, 1/32 of a beat before the main note. The buzz roll is written as 1/32-note strokes in the MIDI export.
+BPM70
+BAR4/4
+~SD.R:SD.L|~SD.L:SD.R|~SD.R:SD.L|~SD.L:SD.R
+~SD.R:SD.L:SD.R|~SD.L:SD.R:SD.L|~SD.R:SD.L:SD.R|~SD.L:SD.R:SD.L
+~~SD.R|~~SD.L|~~SD.R|~~SD.L
+SD*|SD*|SD*|SD>
+SD*:SD*|SD*:SD*|SD*:SD*|CC!+BD

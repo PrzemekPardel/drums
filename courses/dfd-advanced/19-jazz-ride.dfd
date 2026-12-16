@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 19: Jazz ride pattern
+# Objective: Swing ride pattern with the hi-hat pedal on 2 and 4 and the bass drum feathered on every beat.
+# Practice: Two voices: cymbals in the first, feet in the second. The bass drum is written pp (feathering).
 BPM140
 BAR4/4
-RD+BD|RD+BD+PHH:ER:RD|RD+BD|RD+BD+PHH:ER:RD
-RD+BD|RD+BD+PHH:ER:RD|RD+BD|RD+BD+PHH:ER:RD
-RD+BD|RD+BD+PHH:ER:RD|RD+BD|RD+BD+PHH:ER:RD
-RD+BD|RD+BD+PHH:ER:RD|RD+BD|RD+BD+PHH:ER:RD
+RD|RD:R:RD|RD|RD:R:RD ; BD@pp|BD@pp+PHH|BD@pp|BD@pp+PHH x4

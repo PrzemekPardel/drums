@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 03: Blast beats
+# Objective: Traditional blast (bass drum and snare alternating) and hammer blast (unison).
+# Practice: Practise at 120 BPM before the written tempo; relax the shoulders.
 BPM160
 BAR4/4
-RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD
-RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD
-RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD
-RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD
+RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD|RD+BD:SD:RD+BD:SD x2
+RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD|RD+BD+SD:RD+BD+SD x2
