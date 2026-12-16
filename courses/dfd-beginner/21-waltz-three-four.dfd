@@ -1,6 +1,7 @@
+# Drums for Developers - Beginner, lesson 21: Waltz in 3/4
+# Objective: Three beats per bar with the bass drum on 1.
+# Practice: Count 1 and 2 and 3 and; the fill occupies beats 2 and 3.
 BPM90
 BAR3/4
-HH+BD:HH|HH+SD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+SD:HH x3
 HH+BD:HH|SD:SD|SD:SD

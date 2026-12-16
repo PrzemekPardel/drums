@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 01: Double bass drum sixteenths
+# Objective: Continuous sixteenth notes with two bass drums or a double pedal.
+# Practice: Lead with the right foot on every beat (R L R L). Start at 80 BPM and increase by 5 BPM.
 BPM100
 BAR4/4
-RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD|RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD
-RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD|RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD
-RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD|RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD
-RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD|RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD
+RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD|RD+BD:BD:BD:BD|RD+SD+BD:BD:BD:BD x4

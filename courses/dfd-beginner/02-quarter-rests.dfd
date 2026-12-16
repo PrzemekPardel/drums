@@ -1,3 +1,6 @@
+# Drums for Developers - Beginner, lesson 02: Quarter-note rests
+# Objective: Keep counting through the rests; a rest lasts exactly as long as a note in the same position.
+# Practice: Tap the foot on every beat, including rests.
 BPM60
 BAR4/4
 SD|SD|SD|QR

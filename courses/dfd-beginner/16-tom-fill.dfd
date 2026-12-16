@@ -1,7 +1,8 @@
+# Drums for Developers - Beginner, lesson 16: Fill across the toms
+# Objective: Move from snare to floor tom in eighth notes and land on a crash.
+# Practice: Move the arms, not only the wrists, between drums.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x3
 HH+BD:HH|HH+SD:HH|SD:T1|T2:FT
 CC+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH

@@ -1,3 +1,6 @@
+# Drums for Developers - Intermediate, lesson 05: Ghost notes
+# Objective: Play very soft snare notes between the hi-hat strokes.
+# Practice: Ghost notes are played from about 2 cm above the head; the backbeat from full height.
 BPM80
 BAR4/4
 HH+BD:HH|HH+SD:HH+GN|HH+BD:HH|HH+SD:HH+GN

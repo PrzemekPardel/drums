@@ -1,6 +1,8 @@
+# Drums for Developers - Beginner, lesson 20: Offbeat eighth notes
+# Objective: Play the hi-hat only on the 'and' of each beat.
+# Practice: Feel the downbeat during the eighth rest; add the bass drum only when the offbeat is stable.
 BPM80
 BAR4/4
-ER:HH|ER:HH|ER:HH|ER:HH
-ER:HH|ER:HH|ER:HH|ER:HH
+ER:HH|ER:HH|ER:HH|ER:HH x2
 BD:HH|BD:HH|BD:HH|BD:HH
 BD:HH|BD+SD:HH|BD:HH|BD+SD:HH

@@ -1,3 +1,6 @@
+# Drums for Developers - Intermediate, lesson 15: Anticipated crash
+# Objective: Push the crash forward to the 'and' of 4.
+# Practice: Do not play the bass drum on beat 1 of the following bar; the push replaces it.
 BPM110
 BAR4/4
 HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:CC+BD

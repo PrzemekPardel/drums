@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 19: Bass drum doubles
+# Objective: Two consecutive sixteenth notes on the bass drum.
+# Practice: The two notes must have equal volume.
 BPM90
 BAR4/4
-HH+BD:HH:HH:HH+BD|HH+SD:HH|HH+BD:HH:HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH:HH:HH+BD|HH+SD:HH|HH+BD:HH:HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH:HH:HH+BD|HH+SD:HH|HH+BD:HH:HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH:HH:HH+BD|HH+SD:HH|HH+BD:HH:HH+BD:HH+BD|HH+SD:HH
+HH+BD:HH:HH:HH+BD|HH+SD:HH|HH+BD:HH:HH+BD:HH+BD|HH+SD:HH x4

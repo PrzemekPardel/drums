@@ -1,11 +1,12 @@
+# Drums for Developers - Beginner, lesson 22: First song form
+# Objective: An eight-bar form: verse groove, fill, chorus groove, fill, ending.
+# Practice: Play the form without stopping; it summarises the whole course.
 BPM90
 BAR4/4
 CC+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x2
 HH+BD:HH|HH+SD:HH|SD:T1|T2:FT
 CC+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH+BD|HH+SD:HH x2
 SD:SD:SD:SD|T1:T1:T1:T1|T2:T2|FT:FT
 CC+BD|QR|QR|QR

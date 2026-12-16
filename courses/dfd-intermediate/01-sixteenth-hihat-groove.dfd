@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 01: Sixteenth-note hi-hat groove
+# Objective: Keep sixteenth notes on the hi-hat with one hand while the feet and left hand play the backbeat.
+# Practice: Accent the downbeats on the hi-hat; the three other sixteenths are softer.
 BPM80
 BAR4/4
-HH+BD:HH:HH:HH|HH+SD:HH:HH:HH|HH+BD:HH:HH:HH|HH+SD:HH:HH:HH
-HH+BD:HH:HH:HH|HH+SD:HH:HH:HH|HH+BD:HH:HH:HH|HH+SD:HH:HH:HH
-HH+BD:HH:HH:HH|HH+SD:HH:HH:HH|HH+BD:HH:HH:HH|HH+SD:HH:HH:HH
-HH+BD:HH:HH:HH|HH+SD:HH:HH:HH|HH+BD:HH:HH:HH|HH+SD:HH:HH:HH
+HH+BD:HH:HH:HH|HH+SD:HH:HH:HH|HH+BD:HH:HH:HH|HH+SD:HH:HH:HH x4

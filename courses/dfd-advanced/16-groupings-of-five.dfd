@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 16: Groupings of five sixteenths
+# Objective: Accents every five sixteenths (positions 0, 5, 10, 15) restarting each bar.
+# Practice: The accent moves one sixteenth later in each beat.
 BPM90
 BAR4/4
-RD+BD:HH:HH:HH|HH+SD:RD+BD:HH:HH|HH:HH:RD+BD:HH|HH+SD:HH:HH:RD+BD
-RD+BD:HH:HH:HH|HH+SD:RD+BD:HH:HH|HH:HH:RD+BD:HH|HH+SD:HH:HH:RD+BD
-RD+BD:HH:HH:HH|HH+SD:RD+BD:HH:HH|HH:HH:RD+BD:HH|HH+SD:HH:HH:RD+BD
-RD+BD:HH:HH:HH|HH+SD:RD+BD:HH:HH|HH:HH:RD+BD:HH|HH+SD:HH:HH:RD+BD
+RD+BD:HH:HH:HH|HH+SD:RD+BD:HH:HH|HH:HH:RD+BD:HH|HH+SD:HH:HH:RD+BD x4

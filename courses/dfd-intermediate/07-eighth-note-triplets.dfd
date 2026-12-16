@@ -1,6 +1,7 @@
+# Drums for Developers - Intermediate, lesson 07: Eighth-note triplets
+# Objective: Three equal notes per beat and switching between triplets and eighths.
+# Practice: Count 1-trip-let 2-trip-let; the hand leading each beat alternates (R L R, L R L).
 BPM70
 BAR4/4
-SD:SD:SD|SD:SD:SD|SD:SD:SD|SD:SD:SD
-SD:SD:SD|SD:SD:SD|SD:SD:SD|SD:SD:SD
-SD:SD:SD|SD:SD|SD:SD:SD|SD:SD
-SD:SD:SD|SD:SD|SD:SD:SD|SD:SD
+SD:SD:SD|SD:SD:SD|SD:SD:SD|SD:SD:SD x2
+SD:SD:SD|SD:SD|SD:SD:SD|SD:SD x2

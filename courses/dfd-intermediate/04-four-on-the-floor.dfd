@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 04: Four on the floor
+# Objective: Disco and dance groove with the bass drum on every beat and open hi-hat on the offbeats.
+# Practice: Close the hi-hat with the foot on each beat; the open sound must be short and even.
 BPM120
 BAR4/4
-BD+HH:OHH|BD+SD+HH:OHH|BD+HH:OHH|BD+SD+HH:OHH
-BD+HH:OHH|BD+SD+HH:OHH|BD+HH:OHH|BD+SD+HH:OHH
-BD+HH:OHH|BD+SD+HH:OHH|BD+HH:OHH|BD+SD+HH:OHH
-BD+HH:OHH|BD+SD+HH:OHH|BD+HH:OHH|BD+SD+HH:OHH
+BD+HH:OHH|BD+SD+HH:OHH|BD+HH:OHH|BD+SD+HH:OHH x4

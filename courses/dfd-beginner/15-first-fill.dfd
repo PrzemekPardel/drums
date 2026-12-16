@@ -1,6 +1,7 @@
+# Drums for Developers - Beginner, lesson 15: First fill on the snare
+# Objective: Replace beat 4 of the last bar with two snare strokes.
+# Practice: The fill must not change the tempo; count the groove bars aloud.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x3
 HH+BD:HH|HH+SD:HH|HH+BD:HH|SD:SD

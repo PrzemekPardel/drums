@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 12: Linear groove
+# Objective: No two voices sound together: each sixteenth is played by exactly one limb.
+# Practice: Check every position of the grid view: each column has at most one 'x'.
 BPM80
 BAR4/4
-HH:HH:SD:BD|HH:BD:SD:HH|HH:HH:SD:BD|HH:BD:SD:SD
-HH:HH:SD:BD|HH:BD:SD:HH|HH:HH:SD:BD|HH:BD:SD:SD
-HH:HH:SD:BD|HH:BD:SD:HH|HH:HH:SD:BD|HH:BD:SD:SD
-HH:HH:SD:BD|HH:BD:SD:HH|HH:HH:SD:BD|HH:BD:SD:SD
+HH:HH:SD:BD|HH:BD:SD:HH|HH:HH:SD:BD|HH:BD:SD:SD x4

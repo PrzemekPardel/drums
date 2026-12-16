@@ -1,6 +1,7 @@
+# Drums for Developers - Advanced, lesson 07: Groove in 5/4
+# Objective: Five beats per bar, grouped 3 + 2.
+# Practice: Count 1 2 3 1 2 at first, then 1 2 3 4 5.
 BPM160
 BAR5/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+BD:HH|HH+SD:HH x3
 HH+BD:HH|HH+SD:HH|HH+BD:HH|SD:SD|T1:FT

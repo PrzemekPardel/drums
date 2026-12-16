@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 01: Quarter notes
+# Objective: Play one stroke per beat and count 1 2 3 4 aloud.
+# Practice: Alternate hands (R L R L). Keep the stick height equal for every stroke.
 BPM60
 BAR4/4
-SD|SD|SD|SD
-SD|SD|SD|SD
-SD|SD|SD|SD
-SD|SD|SD|SD
+SD|SD|SD|SD x4

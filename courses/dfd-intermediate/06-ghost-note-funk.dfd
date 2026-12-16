@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 06: Funk groove with ghost notes
+# Objective: A one-bar funk pattern using sixteenth-note ghost notes.
+# Practice: Start at 60 BPM. Keep the hi-hat even regardless of what the snare does.
 BPM90
 BAR4/4
-HH+BD:HH+GN:HH:HH+BD|HH+SD:HH:HH+GN:HH|HH:HH+GN:HH+BD:HH|HH+SD:HH:HH+GN:HH+GN
-HH+BD:HH+GN:HH:HH+BD|HH+SD:HH:HH+GN:HH|HH:HH+GN:HH+BD:HH|HH+SD:HH:HH+GN:HH+GN
-HH+BD:HH+GN:HH:HH+BD|HH+SD:HH:HH+GN:HH|HH:HH+GN:HH+BD:HH|HH+SD:HH:HH+GN:HH+GN
-HH+BD:HH+GN:HH:HH+BD|HH+SD:HH:HH+GN:HH|HH:HH+GN:HH+BD:HH|HH+SD:HH:HH+GN:HH+GN
+HH+BD:HH+GN:HH:HH+BD|HH+SD:HH:HH+GN:HH|HH:HH+GN:HH+BD:HH|HH+SD:HH:HH+GN:HH+GN x4

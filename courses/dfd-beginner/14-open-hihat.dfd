@@ -1,6 +1,7 @@
+# Drums for Developers - Beginner, lesson 14: Open hi-hat
+# Objective: Open the hi-hat for one eighth note and close it on the next beat.
+# Practice: Lift the left heel slightly; close the hats exactly on the following beat.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:OHH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:OHH
-HH+BD:OHH|HH+SD:HH|HH+BD:OHH|HH+SD:HH
-HH+BD:OHH|HH+SD:HH|HH+BD:OHH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:OHH x2
+HH+BD:OHH|HH+SD:HH|HH+BD:OHH|HH+SD:HH x2

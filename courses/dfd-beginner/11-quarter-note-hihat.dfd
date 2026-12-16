@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 11: Quarter-note hi-hat groove
+# Objective: A sparse groove for ballads and slow songs.
+# Practice: Let each note ring; do not rush the space between beats.
 BPM90
 BAR4/4
-HH+BD|HH+SD|HH+BD|HH+SD
-HH+BD|HH+SD|HH+BD|HH+SD
-HH+BD|HH+SD|HH+BD|HH+SD
-HH+BD|HH+SD|HH+BD|HH+SD
+HH+BD|HH+SD|HH+BD|HH+SD x4

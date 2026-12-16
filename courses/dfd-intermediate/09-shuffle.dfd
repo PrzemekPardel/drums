@@ -1,3 +1,6 @@
+# Drums for Developers - Intermediate, lesson 09: Shuffle
+# Objective: Swung eighths built from the first and third note of a triplet.
+# Practice: The rest is a triplet eighth rest (one of three parts, written ER).
 BPM100
 BAR4/4
 HH+BD:ER:HH|HH+SD:ER:HH|HH+BD:ER:HH|HH+SD:ER:HH

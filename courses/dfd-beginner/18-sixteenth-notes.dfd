@@ -1,6 +1,7 @@
+# Drums for Developers - Beginner, lesson 18: Sixteenth notes
+# Objective: Four equal strokes per beat (1 e and a).
+# Practice: Alternate hands strictly; switch between 4, 2 and 1 notes per beat without stopping.
 BPM60
 BAR4/4
-SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD
-SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD
-SD:SD:SD:SD|SD:SD|SD:SD:SD:SD|SD
-SD:SD:SD:SD|SD:SD|SD:SD:SD:SD|SD
+SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD|SD:SD:SD:SD x2
+SD:SD:SD:SD|SD:SD|SD:SD:SD:SD|SD x2

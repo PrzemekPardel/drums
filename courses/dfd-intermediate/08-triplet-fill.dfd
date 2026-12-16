@@ -1,7 +1,8 @@
+# Drums for Developers - Intermediate, lesson 08: Triplet fill
+# Objective: A full-bar triplet fill around the kit after an eighth-note groove.
+# Practice: The change from two to three notes per beat must not change the length of the beat.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x3
 SD:SD:SD|T1:T1:T1|T2:T2:T2|FT:FT:FT
 CC+BD|QR|QR|QR

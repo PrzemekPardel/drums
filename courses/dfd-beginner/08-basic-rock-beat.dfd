@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 08: Basic rock beat
+# Objective: Combine the three previous lessons into the standard rock beat.
+# Practice: Practise at 60, 80 and 100 BPM with a metronome.
 BPM80
 BAR4/4
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
-HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH
+HH+BD:HH|HH+SD:HH|HH+BD:HH|HH+SD:HH x4

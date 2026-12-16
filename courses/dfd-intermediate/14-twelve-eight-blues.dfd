@@ -1,6 +1,7 @@
+# Drums for Developers - Intermediate, lesson 14: 12/8 blues
+# Objective: Slow blues feel: four dotted-quarter pulses of three eighths.
+# Practice: Compare with the shuffle: one 12/8 bar equals one 4/4 bar of triplets.
 BPM180
 BAR12/8
-RD+BD|RD|RD|RD+SD|RD|RD|RD+BD|RD|RD|RD+SD|RD|RD
-RD+BD|RD|RD|RD+SD|RD|RD|RD+BD|RD|RD|RD+SD|RD|RD
-RD+BD|RD|RD|RD+SD|RD|RD|RD+BD|RD|RD|RD+SD|RD|RD
+RD+BD|RD|RD|RD+SD|RD|RD|RD+BD|RD|RD|RD+SD|RD|RD x3
 RD+BD|RD|RD|RD+SD|RD|RD|SD|SD|SD|T1|T2|FT

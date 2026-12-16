@@ -1,6 +1,6 @@
+# Drums for Developers - Advanced, lesson 15: Groupings of three sixteenths
+# Objective: Accents every three sixteenths (positions 0, 3, 6, 9, 12, 15) over a 4/4 bar.
+# Practice: This is the rhythmic basis of implied metric modulation to a dotted-eighth pulse.
 BPM90
 BAR4/4
-OHH+BD:HH:HH:OHH+BD|HH:HH+SD:OHH+BD:HH|HH:OHH+BD:HH:HH+SD|OHH+BD:HH:HH:OHH+BD
-OHH+BD:HH:HH:OHH+BD|HH:HH+SD:OHH+BD:HH|HH:OHH+BD:HH:HH+SD|OHH+BD:HH:HH:OHH+BD
-OHH+BD:HH:HH:OHH+BD|HH:HH+SD:OHH+BD:HH|HH:OHH+BD:HH:HH+SD|OHH+BD:HH:HH:OHH+BD
-OHH+BD:HH:HH:OHH+BD|HH:HH+SD:OHH+BD:HH|HH:OHH+BD:HH:HH+SD|OHH+BD:HH:HH:OHH+BD
+OHH+BD:HH:HH:OHH+BD|HH:HH+SD:OHH+BD:HH|HH:OHH+BD:HH:HH+SD|OHH+BD:HH:HH:OHH+BD x4

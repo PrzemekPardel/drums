@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 17: Paradiddle groove
+# Objective: The same sticking as a groove: the first left-hand stroke of beats 2 and 4 becomes the backbeat.
+# Practice: All other left-hand strokes are ghost notes.
 BPM80
 BAR4/4
-HH+BD:GN:HH:HH|SD:HH:GN:GN|HH+BD:GN:HH:HH|SD:HH:GN:GN
-HH+BD:GN:HH:HH|SD:HH:GN:GN|HH+BD:GN:HH:HH|SD:HH:GN:GN
-HH+BD:GN:HH:HH|SD:HH:GN:GN|HH+BD:GN:HH:HH|SD:HH:GN:GN
-HH+BD:GN:HH:HH|SD:HH:GN:GN|HH+BD:GN:HH:HH|SD:HH:GN:GN
+HH.R+BD:SD.L@pp:HH.R:HH.R|SD.L>:HH.R:SD.L@pp:SD.L@pp|HH.R+BD:SD.L@pp:HH.R:HH.R|SD.L>:HH.R:SD.L@pp:SD.L@pp x4

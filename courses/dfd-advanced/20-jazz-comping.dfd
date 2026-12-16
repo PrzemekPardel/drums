@@ -1,6 +1,9 @@
+# Drums for Developers - Advanced, lesson 20: Jazz comping
+# Objective: Independent snare and bass drum figures against the ride pattern.
+# Practice: Three voices: ride, hi-hat pedal (written on every beat here as an independence exercise) and the comping voice of snare and bass drum.
 BPM140
 BAR4/4
-RD|RD+PHH:ER:RD+SD|RD|RD+PHH:ER:RD
-RD|RD+PHH:SD:RD|RD+SD|RD+PHH:ER:RD+BD
-RD|RD+PHH:ER:RD|RD:SD:SD|RD+PHH:ER:RD
-RD+BD|RD+PHH:ER:RD+SD|RD|RD+PHH:SD:RD+BD
+RD|RD:R:RD|RD|RD:R:RD ; PHH|PHH|PHH|PHH ; QR|R:R:SD@p|QR|QR
+RD|RD:R:RD|RD|RD:R:RD ; PHH|PHH|PHH|PHH ; QR|R:SD@p:R|SD>|R:R:BD
+RD|RD:R:RD|RD|RD:R:RD ; PHH|PHH|PHH|PHH ; QR|QR|R:SD@p:SD@p|QR
+RD|RD:R:RD|RD|RD:R:RD ; PHH|PHH|PHH|PHH ; BD|R:R:SD@p|QR|R:SD>:BD

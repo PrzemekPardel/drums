@@ -1,3 +1,6 @@
+# Drums for Developers - Beginner, lesson 10: Rock beat, bass drum on 1-and and 2-and
+# Objective: Read two different bass drum patterns in alternation.
+# Practice: Loop each bar separately before playing the four-bar sequence.
 BPM80
 BAR4/4
 HH+BD:HH+BD|HH+SD:HH|HH+BD:HH|HH+SD:HH

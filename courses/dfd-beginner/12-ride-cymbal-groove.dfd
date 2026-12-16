@@ -1,6 +1,6 @@
+# Drums for Developers - Beginner, lesson 12: Ride cymbal groove
+# Objective: Move the time keeper from the hi-hat to the ride cymbal.
+# Practice: Play on the bow of the ride, halfway between bell and edge.
 BPM80
 BAR4/4
-RD+BD:RD|RD+SD:RD|RD+BD:RD|RD+SD:RD
-RD+BD:RD|RD+SD:RD|RD+BD:RD|RD+SD:RD
-RD+BD:RD|RD+SD:RD|RD+BD:RD|RD+SD:RD
-RD+BD:RD|RD+SD:RD|RD+BD:RD|RD+SD:RD
+RD+BD:RD|RD+SD:RD|RD+BD:RD|RD+SD:RD x4

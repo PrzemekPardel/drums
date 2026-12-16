@@ -1,6 +1,6 @@
+# Drums for Developers - Intermediate, lesson 10: Half-time shuffle
+# Objective: Shuffle with the backbeat only on beat 3.
+# Practice: Prepares the Purdie and Porcaro shuffles in the advanced course.
 BPM140
 BAR4/4
-HH+BD:ER:HH|HH:ER:HH|HH+SD:ER:HH|HH:ER:HH+BD
-HH+BD:ER:HH|HH:ER:HH|HH+SD:ER:HH|HH:ER:HH+BD
-HH+BD:ER:HH|HH:ER:HH|HH+SD:ER:HH|HH:ER:HH+BD
-HH+BD:ER:HH|HH:ER:HH|HH+SD:ER:HH|HH:ER:HH+BD
+HH+BD:ER:HH|HH:ER:HH|HH+SD:ER:HH|HH:ER:HH+BD x4

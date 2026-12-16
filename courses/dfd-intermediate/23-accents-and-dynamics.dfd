@@ -1,0 +1,10 @@
+# Drums for Developers - Intermediate, lesson 23: Accents and dynamic levels
+# Objective: Accents (>) and the six dynamic levels pp, p, mp, mf, f, ff (velocities 33 to 112 in steps of 16).
+# Practice: Play accents from full height and unaccented notes from about 5 cm; keep the height constant within a level.
+BPM80
+BAR4/4
+SD>:SD:SD:SD|SD>:SD:SD:SD|SD>:SD:SD:SD|SD>:SD:SD:SD
+SD>:SD:SD>:SD|SD:SD>:SD:SD>|SD>:SD:SD:SD>|SD:SD>:SD>:SD
+SD@pp:SD@pp:SD@pp:SD@pp|SD@p:SD@p:SD@p:SD@p|SD@mp:SD@mp:SD@mp:SD@mp|SD@mf:SD@mf:SD@mf:SD@mf
+SD@f:SD@f:SD@f:SD@f|SD@ff:SD@ff:SD@ff:SD@ff|SD@f:SD@mf:SD@mp:SD@p|SD@pp:R:R:R
+HH.R>+BD:HH.R:HH.R:HH.R|HH.R>+SD.L:HH.R:HH.R:HH.R|HH.R>+BD:HH.R:HH.R+BD:HH.R|HH.R>+SD.L:HH.R:HH.R:HH.R

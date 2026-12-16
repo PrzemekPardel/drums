@@ -1,3 +1,6 @@
+# Drums for Developers - Intermediate, lesson 02: Bass drum on 'e' and 'a'
+# Objective: Place bass drum notes on every sixteenth position of the beat.
+# Practice: Loop each beat that contains a new position before playing the bar.
 BPM80
 BAR4/4
 HH+BD:HH:HH:HH+BD|HH+SD:HH:HH:HH|HH+BD:HH:HH+BD:HH|HH+SD:HH:HH:HH
