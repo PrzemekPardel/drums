@@ -23,7 +23,7 @@ Drum legend recommended by the Percussive Arts Society
 ## Additional drum kit elements
 - `GN`  - Ghost note
 - `BD1` - Bass drum 1
-- `LFT` - Low flor tom-tom
+- `LFT` - Low floor tom-tom
 - `LTT` - Low tom-tom
 - `TB`  - Tambourine
 - `AS`  - Acoustic snare
@@ -37,8 +37,8 @@ Drum legend recommended by the Percussive Arts Society
 
 ## Tempo
 While tempo is described or indicated in many different ways, including with a range of words (e.g., "Slowly", "Adagio" and so on), it is typically measured in beats per minute (bpm or BPM) [(Wikipedia)](https://en.wikipedia.org/wiki/Tempo).
-- `BPM80` - 80 bits per minute
-- `BPM120` - 120 bits per minute
+- `BPM80` - 80 beats per minute
+- `BPM120` - 120 beats per minute
 
 ## Bar - Time signature
 In musical notation, a bar (or measure) is a segment of time corresponding to a specific number of beats in which each beat is represented by a particular note value and the boundaries of the bar are indicated by vertical bar lines. Dividing music into bars provides regular reference points to pinpoint locations within a musical composition. It also makes written music easier to follow, since each bar of staff symbols can be read and played as a batch.
@@ -46,7 +46,7 @@ In musical notation, a bar (or measure) is a segment of time corresponding to a 
 Typically, a piece consists of several bars of the same length, and in modern musical notation the number of beats in each bar is specified at the beginning of the score by the time signature. In simple time, (such as 3/4), the top figure indicates the number of beats per bar, while the bottom number indicates the note value of the beat (the beat has a quarter note value in the 3/4 example) [(Wikipedia)](https://en.wikipedia.org/wiki/Bar_(music)).
 - `BAR3/4` - 3/4 time indicates that there are three beats per bar and each beat has the duration of a quarter note. 
 - `BAR6/8` - 6/8 time indicates that there are six beats per measure and each beat has the duration of an eighth-note.
-- `BAR4/4` - 4/4 time indicates that are four beats per measure and each beat has the duration of a quarter-note.
+- `BAR4/4` - 4/4 time indicates that there are four beats per measure and each beat has the duration of a quarter-note.
 
 ## Rest
 A rest is a musical notation sign that indicates the absence of a sound. Each rest symbol and name corresponds with a particular note value for length, indicating how long the silence should last [(Wikipedia)](https://en.wikipedia.org/wiki/Rest_(music)).
@@ -70,15 +70,15 @@ Source `From Wikimedia Commons, the free media repository`
 1. `BPM80` 
 > Line 2 - Time signature
 2. `BAR4/4` 
-> Line 3+ Music Notation - Each line representes one bar (measure)
-> Simbol `|` connecting all notes in bar
+> Line 3+ Music Notation - Each line represents one bar (measure)
+> Symbol `|` connecting all notes in bar
 3. `HH`|`HH`|`HH`|`HH`
-> Simbol `+` enabling notes for drum elements
+> Symbol `+` enabling notes for drum elements
 4. `HH`+`BD`|`HH`+`SD`|`HH`+`BD`|`HH`+`BD`
 > ![Line 3 and 4 - Notation](/images/2.jpg)
 > Line 3 and 4 - Notation
 
-> Simbol `:` connect multiple consecutive notes
+> Symbol `:` connect multiple consecutive notes
 5. `HH`+`BD`:`HH`|`HH`+`SD`|`HH`+`BD`:`HH`|`HH`+`BD`
 > ![Line 5 - Notation](/images/3.jpg)
 > Line 5 - Notation
@@ -90,4 +90,54 @@ BAR4/4
 HH|HH|HH|HH
 HH+BD|HH+SD|HH+BD|HH+BD
 HH+BD:HH|HH+SD|HH+BD:HH|HH+BD
+```
+
+## Notation rules
+1. Line 1 is the tempo (`BPM<number>`), line 2 is the time signature (`BAR<beats>/<unit>`), every following line is exactly one bar. Empty lines and comments are not allowed.
+2. The tempo refers to the beat unit of the time signature. In `BAR4/4` it counts quarter notes, in `BAR6/8` it counts eighth notes (e.g. 46 dotted quarters per minute is written `BPM138` in `BAR6/8`).
+3. The symbol `|` separates beats. A bar must contain exactly as many beats as the upper number of the time signature (4 in `BAR4/4`, 6 in `BAR6/8`).
+4. The symbol `:` divides one beat into equal parts. The number of parts defines the note value:
+
+| Items in a beat (`BAR x/4`) | Note value | Example |
+|---|---|---|
+| 1 | quarter note | `HH` |
+| 2 | eighth notes | `HH:HH` |
+| 3 | eighth-note triplet | `HH:GN:HH` |
+| 4 | sixteenth notes | `SD:SD:SD:SD` |
+| 6 | sixteenth-note triplets | `SD:SD:SD:SD:SD:SD` |
+| 8 | thirty-second notes | `SD:SD:SD:SD:SD:SD:SD:SD` |
+
+5. The symbol `+` joins elements played at the same time. Each element may appear only once in a group.
+6. A rest fills an empty position and is never joined with `+`. Its position defines its length; use the symbol that matches it: `QR` for a whole beat in `BAR x/4`, `ER` for one of two parts, `SR` for one of four parts.
+7. `GN` is a ghost note played on the snare drum.
+
+## Example 2 - subdivisions and rests
+> Gallop: eighth note followed by two sixteenth notes on the bass drum (positions 1, 3 and 4 of a sixteenth-note beat)
+1. `RD`+`BD`:`SR`:`BD`:`BD`|`RD`+`SD`+`BD`:`SR`:`BD`:`BD`|`RD`+`BD`:`SR`:`BD`:`BD`|`RD`+`SD`+`BD`:`SR`:`BD`:`BD`
+> Half-time shuffle: hi-hat on the first and third triplet, ghost note in the middle, snare on beat 3
+2. `HH`+`BD`:`GN`:`HH`|`HH`:`GN`:`HH`+`BD`|`HH`+`SD`:`GN`:`HH`|`HH`:`GN`:`HH`+`BD`
+> Fill finishing with a crash and three beats of rest
+3. `CC`+`BD`|`QR`|`QR`|`QR`
+
+### RAW File
+```
+BPM160
+BAR4/4
+RD+BD:SR:BD:BD|RD+SD+BD:SR:BD:BD|RD+BD:SR:BD:BD|RD+SD+BD:SR:BD:BD
+HH+BD:GN:HH|HH:GN:HH+BD|HH+SD:GN:HH|HH:GN:HH+BD
+CC+BD|QR|QR|QR
+```
+
+# Files
+- Notation files use the extension `.dfd` (plain UTF-8 text).
+- [songs/](songs/README.md) - example grooves of popular rock, pop-rock, pop and metal songs
+- [courses/](courses/README.md) - courses and lessons for drummers
+- [tools/](tools/README.md) - validator, grid view and MIDI export (`python tools/dfd.py --help`)
+- [CONTRIBUTING.md](CONTRIBUTING.md) - how to add songs, lessons and notation changes
+
+# Quick start
+```
+python tools/dfd.py validate songs courses
+python tools/dfd.py grid songs/rock/acdc-back-in-black.dfd
+python tools/dfd.py midi songs/rock/acdc-back-in-black.dfd --repeat 4
 ```
