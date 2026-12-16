@@ -193,3 +193,16 @@ python tools/dfd.py validate songs courses
 python tools/dfd.py grid songs/rock/acdc-back-in-black.dfd
 python tools/dfd.py midi songs/rock/acdc-back-in-black.dfd --repeat 4
 ```
+
+# License
+The repository uses two licenses:
+
+| Part | License |
+|---|---|
+| Source code: `tools/`, `.github/` | [MIT](LICENSE) |
+| Content: notation specification (`README.md`, `docs/`), courses `courses/dfd-*`, songs `songs/`, images `images/` | [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT) |
+| Course `courses/snp-ostrowski/` | material of its author, Paweł Ostrowski; not covered by the licenses above (see its README) |
+
+Attribution for reuse of the content: *Drums for Developers, Przemek Pardel, https://github.com/PrzemekPardel/drums, CC BY 4.0*.
+
+The song files contain simplified drum patterns written for this project. The licenses apply to these notations only, not to the songs, recordings, titles or trademarks they refer to.

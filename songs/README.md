@@ -4,7 +4,7 @@ This folder contains example song notations written in the Drums for Developers 
 
 ## Scope and accuracy
 
-Each file is a simplified groove study of the main drum part, not a full transcription of the recording. The files reproduce the characteristic pattern of each song (tempo, meter, bass drum and snare placement, cymbal choice) in a few bars, usually: main groove, a fill, and the groove again after a crash. Tempos are approximate values of the studio recordings. The files contain only rhythmic patterns; no lyrics or melodic material are included.
+Each file is a simplified groove study of the main drum part, not a full transcription of the recording. The files reproduce the characteristic pattern of each song (tempo, meter, bass drum and snare placement, cymbal choice) in a few bars, usually: main groove, a fill, and the groove again after a crash. Tempos are approximate values of the studio recordings. The files contain only rhythmic patterns; no lyrics or melodic material are included. The notations are licensed under CC BY 4.0 (see [License](../README.md#license)); the songs and recordings themselves remain the property of their rights holders.
 
 Corrections based on careful listening are welcome (see [CONTRIBUTING](../CONTRIBUTING.md)).
 
