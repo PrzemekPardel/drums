@@ -23,3 +23,6 @@ Lessons live in `courses/<course-name>/`. Each course has its own `README.md` wi
 ## Changing the notation
 
 Proposals that extend the notation (new symbols, new operators) should update, in one pull request, the specification in `docs/notation-spec.md` and `README.md`, the parser and MIDI map in `tools/dfd.py`, and the tests in `tools/test_dfd.py`.
+
+## License of contributions
+By opening a pull request you agree that your code is licensed under the MIT License ([LICENSE](LICENSE)) and your songs, lessons and documentation under CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Do not submit material you do not have the right to license on these terms, such as lessons copied from books or paid courses.
