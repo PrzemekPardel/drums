@@ -129,7 +129,7 @@ CC+BD|QR|QR|QR
 ```
 
 # Files
-- Notation files use the extension `.dfd` (plain UTF-8 text). Lessons created before this convention may have no extension.
+- Notation files use the extension `.dfd` (plain UTF-8 text).
 - [songs/](songs/README.md) - example grooves of popular rock, pop-rock, pop and metal songs
 - [courses/](courses/README.md) - courses and lessons for drummers
 - [tools/](tools/README.md) - validator, grid view and MIDI export (`python tools/dfd.py --help`)
