@@ -49,6 +49,20 @@ INSTRUMENTS: dict[str, tuple[int, int]] = {
 
 RESTS: set[str] = {"LR", "DWR", "WR", "HR", "QR", "ER", "SR", "TSR", "SFR"}
 
+# Rest symbol by exponent e of the note value 1/2^e (WR = 1, HR = 1/2, ...).
+REST_BY_EXPONENT: dict[int, str] = {-2: "LR", -1: "DWR", 0: "WR", 1: "HR", 2: "QR",
+                                    3: "ER", 4: "SR", 5: "TSR", 6: "SFR"}
+
+
+def expected_rest(beat_unit: int, items: int) -> str | None:
+    """Rest symbol for one of `items` equal parts of a beat whose value is 1/beat_unit.
+
+    The written value is the largest power-of-two value not longer than the part,
+    which is the usual convention for tuplets: e = log2(beat_unit) + floor(log2(items)).
+    """
+    e = int(math.log2(beat_unit)) + (items.bit_length() - 1)
+    return REST_BY_EXPONENT.get(e)
+
 BPM_RE = re.compile(r"BPM([1-9][0-9]*)")
 BAR_RE = re.compile(r"BAR([1-9][0-9]*)/(1|2|4|8|16|32|64)")
 
@@ -115,7 +129,9 @@ def parse(text: str, source: str = "<string>") -> Score:
         bar: Bar = []
         for b, beat_raw in enumerate(beats_raw, start=1):
             beat: Beat = []
-            for item_raw in beat_raw.split(":"):
+            parts = beat_raw.split(":")
+            rest_symbol = expected_rest(beat_unit, len(parts))
+            for item_raw in parts:
                 symbols = tuple(item_raw.split("+"))
                 for sym in symbols:
                     if not sym:
@@ -126,6 +142,11 @@ def parse(text: str, source: str = "<string>") -> Score:
                         raise DfdError(source, lineno, f"beat {b}: unknown symbol '{sym}'")
                 if len(symbols) > 1 and any(s in RESTS for s in symbols):
                     raise DfdError(source, lineno, f"beat {b}: a rest cannot be combined with '+'")
+                if symbols[0] in RESTS and symbols[0] != rest_symbol:
+                    raise DfdError(source, lineno,
+                                   f"beat {b}: '{symbols[0]}' does not match its length; "
+                                   f"one of {len(parts)} parts of a 1/{beat_unit} beat is written "
+                                   f"'{rest_symbol or 'not representable'}'")
                 if len(set(symbols)) != len(symbols):
                     raise DfdError(source, lineno, f"beat {b}: symbol repeated in '{item_raw}'")
                 beat.append(symbols)

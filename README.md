@@ -108,7 +108,13 @@ HH+BD:HH|HH+SD|HH+BD:HH|HH+BD
 | 8 | thirty-second notes | `SD:SD:SD:SD:SD:SD:SD:SD` |
 
 5. The symbol `+` joins elements played at the same time. Each element may appear only once in a group.
-6. A rest fills an empty position and is never joined with `+`. Its position defines its length; use the symbol that matches it: `QR` for a whole beat in `BAR x/4`, `ER` for one of two parts, `SR` for one of four parts.
+6. A rest fills an empty position and is never joined with `+`. Its position defines its length, and the symbol must match it. For a beat of value 1/U divided into n parts the rest has the value 1/2^e with e = log2(U) + floor(log2 n), which is the usual convention for tuplets:
+
+| Parts n | 1 | 2-3 | 4-7 | 8-15 | 16-31 |
+|---|---|---|---|---|---|
+| `BAR x/4` | `QR` | `ER` | `SR` | `TSR` | `SFR` |
+| `BAR x/8` | `ER` | `SR` | `TSR` | `SFR` | - |
+
 7. `GN` is a ghost note played on the snare drum.
 
 ## Example 2 - subdivisions and rests
@@ -131,7 +137,8 @@ CC+BD|QR|QR|QR
 # Files
 - Notation files use the extension `.dfd` (plain UTF-8 text).
 - [songs/](songs/README.md) - example grooves of popular rock, pop-rock, pop and metal songs
-- [courses/](courses/README.md) - courses and lessons for drummers
+- [courses/](courses/README.md) - courses and lessons for drummers (beginner, intermediate and advanced, 22 lessons each)
+- [docs/notation-rfc.md](docs/notation-rfc.md) - formal grammar, timing semantics and proposed extensions of the notation
 - [tools/](tools/README.md) - validator, grid view and MIDI export (`python tools/dfd.py --help`)
 - [CONTRIBUTING.md](CONTRIBUTING.md) - how to add songs, lessons and notation changes
 

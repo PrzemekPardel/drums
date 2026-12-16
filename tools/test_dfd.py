@@ -39,6 +39,20 @@ class ParseTests(unittest.TestCase):
         with self.assertRaises(dfd.DfdError):
             dfd.parse("BPM120\nBAR4/4\nHH|QR+SD|HH|HH\n")
 
+    def test_rest_value_must_match_position(self):
+        dfd.parse("BPM120\nBAR4/4\nQR|ER:HH|HH:SR:HH:HH|HH:ER:HH\n")
+        dfd.parse("BPM120\nBAR6/8\nER|SR:HH|HH|HH|HH|HH\n")
+        with self.assertRaises(dfd.DfdError):
+            dfd.parse("BPM120\nBAR4/4\nER|HH|HH|HH\n")
+        with self.assertRaises(dfd.DfdError):
+            dfd.parse("BPM120\nBAR4/4\nHH:QR|HH|HH|HH\n")
+
+    def test_expected_rest(self):
+        cases = {(4, 1): "QR", (4, 2): "ER", (4, 3): "ER", (4, 4): "SR", (4, 5): "SR",
+                 (4, 7): "SR", (4, 8): "TSR", (8, 1): "ER", (2, 1): "HR", (4, 16): "SFR"}
+        for (unit, n), sym in cases.items():
+            self.assertEqual(dfd.expected_rest(unit, n), sym)
+
     def test_empty_symbol(self):
         with self.assertRaises(dfd.DfdError):
             dfd.parse("BPM120\nBAR4/4\nHH|HH+|HH|HH\n")
